@@ -7,6 +7,7 @@ Welcome to the official wiki for **chat.ellisbs.co.uk**! This platform is design
 ## What is chat.ellisbs.co.uk?
 
 **chat.ellisbs.co.uk** is an innovative chat service that aims to foster community interaction, provide real-time support, and enhance communication for all users. Our goal is to create a friendly and informative environment where users can easily access help, share their experiences, and contribute to collective knowledge.
+Currently supports the OpenAI and Claude chat bots. Could be enhanced to use other agents, and to combine their inputs in chat threads.
 
 ## Key Features
 
